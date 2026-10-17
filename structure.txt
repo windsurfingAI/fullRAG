@@ -7,9 +7,14 @@
 │   │   ├── app.py
 │   │   ├── config.py
 │   │   ├── data
+│   │   ├── guardrails
+│   │   │   ├── cinema.co
+│   │   │   ├── config.yml
+│   │   │   └── exemple_colang_logs.co
 │   │   ├── hybrid_search.py
 │   │   ├── __init__.py
-│   │   └── query_rewriter.py
+│   │   ├── query_rewriter.py
+│   │   └── tests
 │   └── tests
 │       └── test_anonymizer.py
 ├── data
@@ -51,4 +56,4 @@
 ├── requirements-dev.txt
 └── structure.txt
 
-12 directories, 39 files
+14 directories, 42 files
